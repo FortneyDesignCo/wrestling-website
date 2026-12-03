@@ -22,25 +22,35 @@
     <img src="wrestling logo.png" alt="Gettysburg Wrestling Logo" id="logo">
   </header>
 
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li>
-        <a href="#">Teams</a>
-        <ul>
-          <li><a href="high-school-boys.html">High School Boys</a></li>
-          <li><a href="high-school-girls.html">High School Girls</a></li>
-          <li><a href="middle-school.html">Middle School Boys</a></li>
-          <li><a href="ms-girls.html">Middle School Girls</a></li>
-          <li><a href="elementary.html">Elementary</a></li>
-        </ul>
-      </li>
-      <li><a href="program-history.html">Program History</a></li>
-      <li><a href="sponsors.html">Sponsors</a></li>
-      <li><a href="events.html">Events</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="https://gettysburgwrestling.printful.me/" target="_blank" rel="noopener">Team Store</a></li>
-    </ul>
+  <nav id="site-nav">
+    <div class="nav-bar">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-sheet" aria-label="Open menu">
+        <span class="menu-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="sheet" id="nav-sheet">
+      <ul class="sheet-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="teams-item">
+          <button class="teams-btn" type="button" aria-expanded="false" aria-controls="teams-sub">Teams <span class="chev" aria-hidden="true">&#9662;</span></button>
+          <div class="teams-sub-wrap">
+            <ul class="teams-sub" id="teams-sub">
+              <li><a href="high-school-boys.html">High School Boys</a></li>
+              <li><a href="high-school-girls.html">High School Girls</a></li>
+              <li><a href="middle-school.html">Middle School Boys</a></li>
+              <li><a href="ms-girls.html">Middle School Girls</a></li>
+              <li><a href="elementary.html">Elementary</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="https://gettysburgwrestling.printful.me/" target="_blank" rel="noopener">Team Store <span class="ext">&#8599; Printful</span></a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="program-history.html">Program History</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
   </nav>
 
   <main>
