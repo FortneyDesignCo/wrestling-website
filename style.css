@@ -161,12 +161,6 @@ nav.is-open .sheet {
   color: var(--primary-maroon);
 }
 
-.sheet-list a .ext {
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--text-secondary);
-}
-
 .teams-btn {
   display: flex;
   justify-content: space-between;
